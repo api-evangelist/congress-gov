@@ -64,7 +64,7 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-The official REST API for the United States Congress, provided by the Library of Congress. It offers public access to machine-readable legislative data including bills, amendments, laws, committee reports, the Congressional Record, nominations, treaties, CRS reports, house votes, hearings, and member information. The API is free to use and requires a key obtained via the Data.gov signup page. Responses are available in JSON or XML format, with version 3 (v3) as the current release.
+The Library of Congress provides the Congress.gov REST API, a free public service that delivers machine‑readable legislative data from the United States Congress. The API gives developers programmatic access to detailed information on bills, amendments, laws, committee reports, the Congressional Record, nominations, treaties, CRS reports, House votes, hearings, and member biographies. Data is available in JSON and XML formats, with the current version 3 (v3) endpoint. Access requires an API key that can be obtained through the Data.gov registration process, enabling transparent and open use of federal legislative information for research, civic tech, and public‑policy applications.
 
 **Areas:** Government · Legislative · Congress · Bills · Amendments · Members · Treaties · Nominations · Congressional Record · US Federal · Government Data
 
@@ -74,10 +74,6 @@ Everything profiled for Congress.gov API is published on APIs.io rather than in 
 
 ### APIs (20)
 
-- [Congress.gov API Amendments API](https://apis.io/apis/congress-gov/congress-gov-amendments-api/) — Returns amendment data from the API
-- [Congress.gov API Bill API](https://apis.io/apis/congress-gov/congress-gov-bill-api/) — Returns bill data from the API
-- [Congress.gov API Bound Congressional Record API](https://apis.io/apis/congress-gov/congress-gov-bound-congressional-record-api/) — Returns bound Congressional Record data from the API
-- [Congress.gov API Committee API](https://apis.io/apis/congress-gov/congress-gov-committee-api/) — Returns committee data from the API
 - [Congress.gov API Committee Meeting API](https://apis.io/apis/congress-gov/congress-gov-committee-meeting-api/) — Returns committee meeting data from the API
 - [Congress.gov API Committee Print API](https://apis.io/apis/congress-gov/congress-gov-committee-print-api/) — Returns committee print data from the API
 - [Congress.gov API Committee Report API](https://apis.io/apis/congress-gov/congress-gov-committee-report-api/) — Returns committee report data from the API
@@ -94,6 +90,10 @@ Everything profiled for Congress.gov API is published on APIs.io rather than in 
 - [Congress.gov API Senate Communication API](https://apis.io/apis/congress-gov/congress-gov-senate-communication-api/) — Returns Senate communication data from the API
 - [Congress.gov API Summaries API](https://apis.io/apis/congress-gov/congress-gov-summaries-api/) — Returns summaries data from the API
 - [Congress.gov API Treaty API](https://apis.io/apis/congress-gov/congress-gov-treaty-api/) — Returns treaty data from the API
+- [Congress.gov API Amendments API](https://apis.io/apis/congress-gov/congress-gov-amendments-api/) — Returns amendment data from the API
+- [Congress.gov API Bill API](https://apis.io/apis/congress-gov/congress-gov-bill-api/) — Returns bill data from the API
+- [Congress.gov API Bound Congressional Record API](https://apis.io/apis/congress-gov/congress-gov-bound-congressional-record-api/) — Returns bound Congressional Record data from the API
+- [Congress.gov API Committee API](https://apis.io/apis/congress-gov/congress-gov-committee-api/) — Returns committee data from the API
 
 ### Published properties
 
@@ -103,9 +103,9 @@ Each property below is a page on APIs.io carrying the machine-readable artifact 
 
 Which operations an agent can call, which act, and which need a human in the loop.
 
-- [Congress Gov Agentic Access](https://apis.io/agentic-access/congress-gov/congress-gov-agentic-access/)
+- [Congress.gov API Agentic Access](https://apis.io/agentic-access/congress-gov/congress-gov-agentic-access/)
 
-#### JSON Schema (135)
+#### JSON Schema (169)
 
 The data models the API reads and writes.
 
@@ -130,11 +130,11 @@ The data models the API reads and writes.
 - [BoundCongressionalRecord](https://apis.io/schemas/congress-gov/congress-gov-boundcongressionalrecord/)
 - [cboCost](https://apis.io/schemas/congress-gov/congress-gov-cbocost/)
 - [Committee](https://apis.io/schemas/congress-gov/congress-gov-committee/)
-- [committeeBill](https://apis.io/schemas/congress-gov/congress-gov-committeebill/)
-- [CommitteeBills](https://apis.io/schemas/congress-gov/congress-gov-committeebills/)
-- [CommitteeCommunication](https://apis.io/schemas/congress-gov/congress-gov-committeecommunication/)
-- [CommitteeDetail](https://apis.io/schemas/congress-gov/congress-gov-committeedetail/)
-- …and 110 more published on APIs.io
+- [CommitteeMeeting](https://apis.io/schemas/congress-gov/congress-gov-committee-meeting/)
+- [CommitteeMeetingDetail](https://apis.io/schemas/congress-gov/congress-gov-committee-meeting-detail/)
+- [CommitteePrint](https://apis.io/schemas/congress-gov/congress-gov-committee-print/)
+- [CommitteePrintDetail](https://apis.io/schemas/congress-gov/congress-gov-committee-print-detail/)
+- …and 144 more published on APIs.io
 
 #### JSON-LD (1)
 
@@ -152,14 +152,14 @@ The provider's domain terms, defined.
 
 Example requests and responses.
 
-- [Congress Gov Amendment List Example](https://apis.io/examples/congress-gov/congress-gov-amendment-list-example/)
-- [Congress Gov Bill Detail Example](https://apis.io/examples/congress-gov/congress-gov-bill-detail-example/)
-- [Congress Gov Bill List Example](https://apis.io/examples/congress-gov/congress-gov-bill-list-example/)
-- [Congress Gov Committee List Example](https://apis.io/examples/congress-gov/congress-gov-committee-list-example/)
-- [Congress Gov Congressional Record Example](https://apis.io/examples/congress-gov/congress-gov-congressional-record-example/)
-- [Congress Gov Member List Example](https://apis.io/examples/congress-gov/congress-gov-member-list-example/)
-- [Congress Gov Nomination List Example](https://apis.io/examples/congress-gov/congress-gov-nomination-list-example/)
-- [Congress Gov Treaty List Example](https://apis.io/examples/congress-gov/congress-gov-treaty-list-example/)
+- [Congress.gov API Amendment List Example](https://apis.io/examples/congress-gov/congress-gov-amendment-list-example/)
+- [Congress.gov API Bill Detail Example](https://apis.io/examples/congress-gov/congress-gov-bill-detail-example/)
+- [Congress.gov API Bill List Example](https://apis.io/examples/congress-gov/congress-gov-bill-list-example/)
+- [Congress.gov API Committee List Example](https://apis.io/examples/congress-gov/congress-gov-committee-list-example/)
+- [Congress.gov API Congressional Record Example](https://apis.io/examples/congress-gov/congress-gov-congressional-record-example/)
+- [Congress.gov API Member List Example](https://apis.io/examples/congress-gov/congress-gov-member-list-example/)
+- [Congress.gov API Nomination List Example](https://apis.io/examples/congress-gov/congress-gov-nomination-list-example/)
+- [Congress.gov API Treaty List Example](https://apis.io/examples/congress-gov/congress-gov-treaty-list-example/)
 
 #### Collections (20)
 
@@ -186,36 +186,37 @@ Postman and Open Collection request collections.
 - [Congress.gov amendments summaries API](https://apis.io/collections/congress-gov/open-congress-gov-summaries-api/)
 - [Congress.gov amendments treaty API](https://apis.io/collections/congress-gov/open-congress-gov-treaty-api/)
 
-#### Governance rules (1)
+#### Governance rules (2)
 
 Spectral rulesets for the provider's contracts.
 
 - [Congress.gov API — jsonschema rules](https://apis.io/rules/congress-gov/congress-gov-jsonschema-spectral-rules/)
+- [Congress.gov API API Rules](https://apis.io/rules/congress-gov/congress-gov-rules/)
 
 #### Security (2)
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [Congress Gov Authentication](https://apis.io/security/congress-gov/congress-gov-authentication/)
-- [Congress Gov Domain Security](https://apis.io/security/congress-gov/congress-gov-domain-security/)
+- [Congress.gov API Authentication](https://apis.io/security/congress-gov/congress-gov-authentication/)
+- [Congress.gov API Domain Security](https://apis.io/security/congress-gov/congress-gov-domain-security/)
 
 #### Plans and pricing (1)
 
 Published plans, tiers and prices.
 
-- [Congress Gov Plans Pricing](https://apis.io/plans/congress-gov/congress-gov-plans-pricing/)
+- [Congress.gov API Plans Pricing](https://apis.io/plans/congress-gov/congress-gov-plans-pricing/)
 
 #### Rate limits (1)
 
 Published request limits.
 
-- [Congress Gov Rate Limits](https://apis.io/rate-limits/congress-gov/congress-gov-rate-limits/)
+- [Congress.gov API Rate Limits](https://apis.io/rate-limits/congress-gov/congress-gov-rate-limits/)
 
 #### FinOps (1)
 
 What the API costs to run, by operation.
 
-- [Congress Gov Finops](https://apis.io/finops/congress-gov/congress-gov-finops/)
+- [Congress.gov API Finops](https://apis.io/finops/congress-gov/congress-gov-finops/)
 
 ## Where to find this API
 
@@ -229,18 +230,18 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 36.0** — thin · rubric 0.24.0 · scored 2026-10-17
+**Kin Score 34.9** — thin · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 66.1 |
-| Contract quality | 49.6 |
+| Contract quality | 54.8 |
 | Contract governance | 9.8 |
-| Operational transparency | 28.9 |
+| Operational transparency | 26.2 |
 | Developer ergonomics | 28.6 |
-| Access clarity | 28.9 |
+| Access clarity | 23.4 |
 
-**Agent readiness 20.7** — agent-aware
+**Agent readiness 25.5** — agent-aware
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -251,7 +252,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Auth Clarity | bearer (partial credit) |
 | Idempotency | na |
 | Error Semantics | — |
-| OpenAPI Examples | — |
+| OpenAPI Examples | partial |
 | Rate Limit Signal | derived (partial credit) |
 | Event Surface Described | — |
 | Agent Skills | — |
@@ -263,8 +264,15 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
+| Pagination Ratio | paginated |
+| Operation Distinctiveness | — |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 16.7** — Government & Public Sector
+**Regulatory alignment 10.8** — Government & Public Sector
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/congress-gov/](https://apis.io/providers/congress-gov/).
 
