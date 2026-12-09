@@ -1,4 +1,4 @@
-# Congress.gov API
+# Library of Congress
 
 <!-- API-EVANGELIST-PROVENANCE:BEGIN -->
 > ### About this repository
@@ -68,9 +68,9 @@ The Library of Congress provides the Congress.gov REST API, a free public servic
 
 **Areas:** Government · Legislative · Congress · Bills · Amendments · Members · Treaties · Nominations · Congressional Record · US Federal · Government Data
 
-## Congress.gov API on APIs.io
+## Library of Congress on APIs.io
 
-Everything profiled for Congress.gov API is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/congress-gov/](https://apis.io/providers/congress-gov/)** — or go straight to one of the APIs or properties below.
+Everything profiled for Library of Congress is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/congress-gov/](https://apis.io/providers/congress-gov/)** — or go straight to one of the APIs or properties below.
 
 ### APIs (20)
 
@@ -103,9 +103,9 @@ Each property below is a page on APIs.io carrying the machine-readable artifact 
 
 Which operations an agent can call, which act, and which need a human in the loop.
 
-- [Congress.gov API Agentic Access](https://apis.io/agentic-access/congress-gov/congress-gov-agentic-access/)
+- [Library of Congress Agentic Access](https://apis.io/agentic-access/congress-gov/congress-gov-agentic-access/)
 
-#### JSON Schema (169)
+#### JSON Schema (180)
 
 The data models the API reads and writes.
 
@@ -113,6 +113,11 @@ The data models the API reads and writes.
 - [Activity](https://apis.io/schemas/congress-gov/congress-gov-activity/)
 - [amendedBill](https://apis.io/schemas/congress-gov/congress-gov-amendedbill/)
 - [Amendment](https://apis.io/schemas/congress-gov/congress-gov-amendment/)
+- [AmendmentActions](https://apis.io/schemas/congress-gov/congress-gov-amendment-actions/)
+- [AmendmentAmendments](https://apis.io/schemas/congress-gov/congress-gov-amendment-amendments/)
+- [AmendmentCosponsors](https://apis.io/schemas/congress-gov/congress-gov-amendment-cosponsors/)
+- [AmendmentNumber](https://apis.io/schemas/congress-gov/congress-gov-amendment-number/)
+- [AmendmentText](https://apis.io/schemas/congress-gov/congress-gov-amendment-text/)
 - [AmendmentActions](https://apis.io/schemas/congress-gov/congress-gov-amendmentactions/)
 - [AmendmentAmendments](https://apis.io/schemas/congress-gov/congress-gov-amendmentamendments/)
 - [AmendmentCosponsors](https://apis.io/schemas/congress-gov/congress-gov-amendmentcosponsors/)
@@ -127,14 +132,9 @@ The data models the API reads and writes.
 - [BillDetail](https://apis.io/schemas/congress-gov/congress-gov-billdetail/)
 - [BillSummaries](https://apis.io/schemas/congress-gov/congress-gov-billsummaries/)
 - [billSummariesArray](https://apis.io/schemas/congress-gov/congress-gov-billsummariesarray/)
+- [BoundCongressionalRecord](https://apis.io/schemas/congress-gov/congress-gov-bound-congressional-record/)
 - [BoundCongressionalRecord](https://apis.io/schemas/congress-gov/congress-gov-boundcongressionalrecord/)
-- [cboCost](https://apis.io/schemas/congress-gov/congress-gov-cbocost/)
-- [Committee](https://apis.io/schemas/congress-gov/congress-gov-committee/)
-- [CommitteeMeeting](https://apis.io/schemas/congress-gov/congress-gov-committee-meeting/)
-- [CommitteeMeetingDetail](https://apis.io/schemas/congress-gov/congress-gov-committee-meeting-detail/)
-- [CommitteePrint](https://apis.io/schemas/congress-gov/congress-gov-committee-print/)
-- [CommitteePrintDetail](https://apis.io/schemas/congress-gov/congress-gov-committee-print-detail/)
-- …and 144 more published on APIs.io
+- …and 155 more published on APIs.io
 
 #### JSON-LD (1)
 
@@ -152,14 +152,14 @@ The provider's domain terms, defined.
 
 Example requests and responses.
 
-- [Congress.gov API Amendment List Example](https://apis.io/examples/congress-gov/congress-gov-amendment-list-example/)
-- [Congress.gov API Bill Detail Example](https://apis.io/examples/congress-gov/congress-gov-bill-detail-example/)
-- [Congress.gov API Bill List Example](https://apis.io/examples/congress-gov/congress-gov-bill-list-example/)
-- [Congress.gov API Committee List Example](https://apis.io/examples/congress-gov/congress-gov-committee-list-example/)
-- [Congress.gov API Congressional Record Example](https://apis.io/examples/congress-gov/congress-gov-congressional-record-example/)
-- [Congress.gov API Member List Example](https://apis.io/examples/congress-gov/congress-gov-member-list-example/)
-- [Congress.gov API Nomination List Example](https://apis.io/examples/congress-gov/congress-gov-nomination-list-example/)
-- [Congress.gov API Treaty List Example](https://apis.io/examples/congress-gov/congress-gov-treaty-list-example/)
+- [Library of Congress Amendment List Example](https://apis.io/examples/congress-gov/congress-gov-amendment-list-example/)
+- [Library of Congress Bill Detail Example](https://apis.io/examples/congress-gov/congress-gov-bill-detail-example/)
+- [Library of Congress Bill List Example](https://apis.io/examples/congress-gov/congress-gov-bill-list-example/)
+- [Library of Congress Committee List Example](https://apis.io/examples/congress-gov/congress-gov-committee-list-example/)
+- [Library of Congress Congressional Record Example](https://apis.io/examples/congress-gov/congress-gov-congressional-record-example/)
+- [Library of Congress Member List Example](https://apis.io/examples/congress-gov/congress-gov-member-list-example/)
+- [Library of Congress Nomination List Example](https://apis.io/examples/congress-gov/congress-gov-nomination-list-example/)
+- [Library of Congress Treaty List Example](https://apis.io/examples/congress-gov/congress-gov-treaty-list-example/)
 
 #### Collections (20)
 
@@ -190,33 +190,33 @@ Postman and Open Collection request collections.
 
 Spectral rulesets for the provider's contracts.
 
-- [Congress.gov API — jsonschema rules](https://apis.io/rules/congress-gov/congress-gov-jsonschema-spectral-rules/)
-- [Congress.gov API API Rules](https://apis.io/rules/congress-gov/congress-gov-rules/)
+- [Library of Congress — jsonschema rules](https://apis.io/rules/congress-gov/congress-gov-jsonschema-spectral-rules/)
+- [Library of Congress API Rules](https://apis.io/rules/congress-gov/congress-gov-rules/)
 
 #### Security (2)
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [Congress.gov API Authentication](https://apis.io/security/congress-gov/congress-gov-authentication/)
-- [Congress.gov API Domain Security](https://apis.io/security/congress-gov/congress-gov-domain-security/)
+- [Library of Congress Authentication](https://apis.io/security/congress-gov/congress-gov-authentication/)
+- [Library of Congress Domain Security](https://apis.io/security/congress-gov/congress-gov-domain-security/)
 
 #### Plans and pricing (1)
 
 Published plans, tiers and prices.
 
-- [Congress.gov API Plans Pricing](https://apis.io/plans/congress-gov/congress-gov-plans-pricing/)
+- [Library of Congress Plans Pricing](https://apis.io/plans/congress-gov/congress-gov-plans-pricing/)
 
 #### Rate limits (1)
 
 Published request limits.
 
-- [Congress.gov API Rate Limits](https://apis.io/rate-limits/congress-gov/congress-gov-rate-limits/)
+- [Library of Congress Rate Limits](https://apis.io/rate-limits/congress-gov/congress-gov-rate-limits/)
 
 #### FinOps (1)
 
 What the API costs to run, by operation.
 
-- [Congress.gov API Finops](https://apis.io/finops/congress-gov/congress-gov-finops/)
+- [Library of Congress Finops](https://apis.io/finops/congress-gov/congress-gov-finops/)
 
 ## Where to find this API
 
@@ -280,7 +280,7 @@ The rubric is published at [github.com/api-evangelist/kin-score](https://github.
 
 API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
 
-The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Congress.gov API: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Library of Congress: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
 
 ## Open an issue
 
